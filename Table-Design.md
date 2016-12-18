@@ -78,5 +78,7 @@ mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks
 * Stock Symbol Codes: http://www.fool.com/FoolFAQ/FoolFAQ0036.htm
 
 ### How to get all sticker symbols from Google
+```
 https://www.google.com/finance?start=0&num=50000&q=${QUERY_STRING}&restype=company&noIL=1
 where QUERY_STRING = urllib.quote('[(exchange == "NASDAQ")]')
+```
