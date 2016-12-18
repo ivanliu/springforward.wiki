@@ -15,7 +15,7 @@ mysql> CREATE TABLE `exchanges` (
   `headquarters` varchar(50) DEFAULT NULL,
   `market_cap` decimal(15,2) DEFAULT NULL,
   `monthly_trade_volumn` decimal(15,2) DEFAULT NULL,
-  `time_zone` varchar(50) DEFAULT NULL,
+  `timezone` varchar(50) DEFAULT NULL,
   `open` varchar(50) DEFAULT NULL,
   `close` varchar(50) DEFAULT NULL,
   PRIMARY KEY (`id`) USING BTREE,
