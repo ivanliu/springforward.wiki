@@ -28,3 +28,17 @@ mysql> CREATE TABLE `exchanges` (
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
 | 1 | APPL | Apple Inc | 2 | United States | Electronic Equipment | 
 | 2 | LNKD | LinkedIn Corporation | 1 | United States | Internet Information Providers | 
+
+```shell
+mysql> USE sfdata;
+mysql> CREATE TABLE `stocks` (
+  `id` int(10) NOT NULL,
+  `ticker` varchar(50) NOT NULL,
+  `name` varchar(100) NOT NULL,
+  `exchange` int(10) NOT NULL,
+  `country` varchar(100) DEFAULT NULL,
+  `category` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id`) USING BTREE,
+  KEY `ix_ticker` (`ticker`) USING BTREE
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;  
+```
