@@ -4,3 +4,20 @@
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-----:|
 | 1 | New York Stock Exchange | NYSE | United States | New York | 19,223 | 1,520 | EST/EDT | 14:30 | 21:00 | 
 | 2 | NASDAQ | NASDAQ | United States | New York | 6,831 | 1,183 | EST/EDT | 14:30 | 21:00 | 
+
+```shell
+mysql> CREATE TABLE `exchanges` (
+  `id` int(10) NOT NULL,
+  `name` varchar(100) NOT NULL,
+  `code` varchar(20) NOT NULL,
+  `economy` varchar(50) DEFAULT NULL,
+  `head­quarters` varchar(50) DEFAULT NULL,
+  `market_cap` int(20) DEFAULT NULL,
+  `monthly_trade_volumn` int(20) DEFAULT NULL,
+  `time_zone` varchar(50) DEFAULT NULL,
+  `open` varchar(50) DEFAULT NULL,
+  `close` varchar(50) DEFAULT NULL,
+  PRIMARY KEY (`id`) USING BTREE,
+  KEY `ix_code` (`code`) USING BTREE
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;  
+```
