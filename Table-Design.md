@@ -73,3 +73,5 @@ mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks
 +-------+---------+------------------------------------------------------------+----------+---------------+
 4 rows in set (0.01 sec)
 ```
+
+* Ticker symbols: https://en.wikipedia.org/wiki/Ticker_symbol
