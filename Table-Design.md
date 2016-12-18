@@ -24,3 +24,7 @@ mysql> CREATE TABLE `exchanges` (
 ```
 
 ### Stocks
+| ID        | Ticker           | Name  | Exchange  | Country | Category | 
+|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
+| 1 | APPL | Apple Inc | 2 | United States | Electronic Equipment | 
+| 2 | LNKD | LinkedIn Corporation | 1 | United States | Internet Information Providers | 
