@@ -42,3 +42,34 @@ mysql> CREATE TABLE `stocks` (
   KEY `ix_ticker` (`ticker`) USING BTREE
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;  
 ```
+
+### Examples
+```shell
+mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks AS s JOIN exchanges AS e ON s.exchange = e.id where s.name like '%Alphabet%';
++------+--------+------------------+----------+---------------+
+| id   | ticker | name             | exchange | economy       |
++------+--------+------------------+----------+---------------+
+| 1284 | GOOG   | Alphabet Class C | NASDAQ   | United States |
+| 1285 | GOOGL  | Alphabet Class A | NASDAQ   | United States |
++------+--------+------------------+----------+---------------+
+2 rows in set (0.01 sec)
+
+mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks AS s JOIN exchanges AS e ON s.exchange = e.id where s.name like '%yahoo%';
++------+--------+------------+----------+---------------+
+| id   | ticker | name       | exchange | economy       |
++------+--------+------------+----------+---------------+
+| 3148 | YHOO   | Yahoo! Inc | NASDAQ   | United States |
++------+--------+------------+----------+---------------+
+1 row in set (0.01 sec)
+
+mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks AS s JOIN exchanges AS e ON s.exchange = e.id where s.name like '%china mobile%';
++-------+---------+------------------------------------------------------------+----------+---------------+
+| id    | ticker  | name                                                       | exchange | economy       |
++-------+---------+------------------------------------------------------------+----------+---------------+
+|  3755 | CHL     | China Mobile [Hong Kong] Ltd                               | NYSE     | United States |
+| 13508 | 0941.HK | China Mobile Ltd                                           | HKG      | Hong Kong     |
+| 13778 | 1308.HK | Deutsche Bank AG - China Mobile European Warrants Mar 2007 | HKG      | Hong Kong     |
+| 13801 | 1340.HK | Fortis Bank S.A./N.V. - China Mobile European Wts Sep 2007 | HKG      | Hong Kong     |
++-------+---------+------------------------------------------------------------+----------+---------------+
+4 rows in set (0.01 sec)
+```
