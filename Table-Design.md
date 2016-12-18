@@ -32,7 +32,7 @@ mysql> CREATE TABLE `exchanges` (
 ```shell
 mysql> USE sfdata;
 mysql> CREATE TABLE `stocks` (
-  `id` int(10) NOT NULL,
+  `id` int(10) NOT NULL AUTO_INCREMENT,
   `ticker` varchar(50) NOT NULL,
   `name` varchar(100) NOT NULL,
   `exchange` int(10) NOT NULL,
