@@ -79,6 +79,6 @@ mysql> select s.id, s.ticker, s.name, e.code as exchange, e.economy  from stocks
 
 ### How to get all ticker symbols from Google
 ```
-https://www.google.com/finance?start=0&num=50000&q=${QUERY_STRING}&restype=company&noIL=1
+https://www.google.com/finance?output=json&start=0&num=50000&q=${QUERY_STRING}&restype=company&noIL=1
 where QUERY_STRING = urllib.quote('[(exchange == "NASDAQ")]')
 ```
